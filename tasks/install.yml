@@ -106,5 +106,7 @@
         uptime_kuma_support_files_result.changed | default(false)
         or uptime_kuma_container_image_pull_result_ansible_module.changed | default(false)
         or uptime_kuma_container_image_pull_result_command.changed | default(false)
+        or uptime_kuma_network_creation_result_ansible_module.changed | default(false)
+        or uptime_kuma_network_creation_result_command.changed | default(false)
         or uptime_kuma_systemd_service_result.changed | default(false)
       }}
